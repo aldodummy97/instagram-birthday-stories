@@ -1,4 +1,4 @@
-# Instagram Birthday Stories
+# ![Instagram Birthday Stories via GAS](./header.png)
 
 Jadwalkan ucapan ulang tahun dari Google Drive ke Instagram Story menggunakan Google Apps Script. Cukup siapkan satu gambar per orang. Tanggal di nama file berulang setiap tahun.
 
