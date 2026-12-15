@@ -1,0 +1,16 @@
+.env*
+.clasp*.json
+*.local.*
+*secret*
+*credential*
+*.zip
+*.mp3
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.xlsx
+*.log
+node_modules/
+.DS_Store
